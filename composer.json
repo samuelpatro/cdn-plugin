@@ -3,7 +3,7 @@
     "type": "october-plugin",
     "description": "Push, sync, clear and serve assets to/from a CDN or include manifest files from webpack or laravel-mix. ",
     "license": "MIT",
-    "homepage": "https://github.com/Samuell1/cdn-plugin",
+    "homepage": "https://github.com/samuelpatro/cdn-plugin",
     "keywords": ["cdn", "manifest", "sync", "octobercms"],
     "authors": [
         {
